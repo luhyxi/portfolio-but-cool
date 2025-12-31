@@ -1,0 +1,168 @@
+/* =========================
+   HERO
+   ========================= */
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+
+  width: 100%;
+  height: 100vh;
+
+  background:
+    radial-gradient(circle at 20% 50%, rgba(59, 130, 246, 0.12), transparent 50%),
+    radial-gradient(circle at 80% 80%, rgba(99, 102, 241, 0.12), transparent 50%),
+    linear-gradient(135deg, #0a1628, #1a2a3a 50%, #0f1b2e);
+
+	background-repeat: no-repeat;
+  background-size: cover;
+
+  padding: 0px 100px;
+}
+
+.hero.chess-pattern {
+  background:
+    repeating-linear-gradient(
+      0deg,
+      rgba(255, 255, 255, 0.02) 0px,
+      rgba(255, 255, 255, 0.02) 20px,
+      transparent 20px,
+      transparent 40px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.02) 0px,
+      rgba(255, 255, 255, 0.02) 20px,
+      transparent 20px,
+      transparent 40px
+    ),
+    radial-gradient(circle at 20% 50%, rgba(59, 130, 246, 0.12), transparent 50%),
+    radial-gradient(circle at 80% 80%, rgba(99, 102, 241, 0.12), transparent 50%),
+    linear-gradient(135deg, #0a1628, #1a2a3a 50%, #0f1b2e);
+
+  background-repeat: repeat;
+  background-size: 40px 40px, 40px 40px, cover, cover, cover;
+  background-position: 0 0, 20px 20px, 0 0, 0 0, 0 0;
+}
+
+/* =========================
+   HERO CONTENT
+   ========================= */
+
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+	padding-bottom: 0.5rem;
+}
+
+
+/* =========================
+   TEXT
+   ========================= */
+
+.hero-name,
+.hero h1 {
+  font-family: Georgia, serif;
+  font-size: 5rem;
+  font-weight: 400;
+  line-height: 1.15;
+}
+
+.hero-title {
+  font-size: 1.5rem;
+  color: #7dd3fc;
+	padding-bottom: 0.5rem;
+}
+
+
+/* =========================
+   BUTTONS
+   ========================= */
+
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+	padding: 0.5rem;
+}
+
+.hero-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+
+  padding: 0.5rem 1rem;
+
+  border-radius: 9999px; /* pill shape */
+  border: 0.5px solid rgba(255, 255, 255, 0.08);
+
+  background: linear-gradient(
+    180deg,
+    rgba(20, 32, 56, 0.9),
+    rgba(10, 22, 40, 0.9)
+  );
+
+  color: #e5e7eb;
+
+  text-decoration: none;
+  font-size: 0.875rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+
+  box-shadow:
+    0 4px 12px rgba(0, 0, 0, 0.35),
+    inset 0 1px 0 rgba(255, 255, 255, 0.05);
+
+  transition:
+    transform 0.15s ease,
+    box-shadow 0.15s ease,
+    background 0.2s ease;
+}
+
+.hero-button:hover {
+  transform: translateY(-1px);
+
+  background: linear-gradient(
+    180deg,
+    rgba(28, 44, 76, 0.95),
+    rgba(14, 28, 52, 0.95)
+  );
+
+  box-shadow:
+    0 6px 18px rgba(0, 0, 0, 0.45),
+    inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+.hero-button:active {
+  transform: translateY(0);
+  box-shadow:
+    0 3px 8px rgba(0, 0, 0, 0.35),
+    inset 0 2px 4px rgba(0, 0, 0, 0.4);
+}
+
+.hero-button:visited{
+	text-decoration: none;
+}
+/* =========================
+   MOBILE
+   ========================= */
+
+@media (max-width: 768px) {
+  .hero-content {
+    padding-inline: 1.5rem;
+  }
+
+  .hero-name {
+    font-size: 3rem;
+  }
+
+  .hero-title {
+    font-size: 1.25rem;
+  }
+
+  .hero-greeting {
+    font-size: 1rem;
+  }
+}
+

@@ -1,0 +1,99 @@
+.resume {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 4rem 1rem 6rem;
+  font-family: system-ui, -apple-system, sans-serif;
+  color: #e5e7eb;
+}
+
+.resume-header {
+  margin-bottom: 4rem;
+}
+
+.resume-header h1 {
+  font-size: 3rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.role {
+  font-size: 1.25rem;
+  color: #93c5fd;
+  margin-top: 0.25rem;
+}
+
+.tagline {
+  margin-top: 0.75rem;
+  color: #9ca3af;
+}
+
+.links {
+  margin-top: 1.5rem;
+  font-size: 0.95rem;
+}
+
+.links a {
+  color: #e5e7eb;
+  text-decoration: none;
+}
+
+.links a:hover {
+  color: #93c5fd;
+}
+
+.resume-section {
+  margin-top: 4rem;
+}
+
+.resume-section h2 {
+  font-size: 1.75rem;
+  margin-bottom: 2rem;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+  padding-bottom: 0.5rem;
+}
+
+.job {
+  margin-bottom: 2.5rem;
+}
+
+.job header {
+  margin-bottom: 0.75rem;
+}
+
+.job h3 {
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+
+.meta {
+  font-size: 0.85rem;
+  color: #9ca3af;
+}
+
+.job ul {
+  margin-left: 1.25rem;
+}
+
+.job li {
+  margin-bottom: 0.5rem;
+  line-height: 1.6;
+}
+
+.skills {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.5rem;
+}
+
+.skills h4 {
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #93c5fd;
+  margin-bottom: 0.25rem;
+}
+
+.skills p {
+  font-size: 0.95rem;
+  color: #d1d5db;
+}

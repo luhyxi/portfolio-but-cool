@@ -1,0 +1,40 @@
+/* Header Styles */
+header {
+	display:flex;
+	background: #111827;
+	height: 4rem;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	color: white;
+	box-shadow: 0 1px 8px rgba(0, 0, 0, 0.35);
+}
+
+header a[href] {
+	color: white;
+	text-decoration: none;
+	padding: 0.5rem 1rem;
+}
+
+header a[href]:hover:not(.home-link) {
+	color: grey;
+}
+
+header a[href]:active,
+header a[href]:visited {
+	text-decoration: none;
+}
+
+/* Navigation */
+.nav {
+	display: flex;
+	gap: .5em 1em;
+}
+
+.nav-item {
+	display: inline-block;
+}
+
+.nav-item a[href]:not(:hover) {
+}
+

@@ -23,8 +23,15 @@
 		{#- Add CSS to the bundle #}
 		<style>/* This is an arbitrary CSS string added to the bundle */</style>
 
-		{#- Add the contents of a file to the bundle #}
-		<style>{% include "css/index.css" %}</style>
+		{#- Add the contents of CSS files to the bundle #}
+		<style>{% include "css/variables.css" %}</style>
+		<style>{% include "css/base.css" %}</style>
+		<style>{% include "css/components.css" %}</style>
+		<style>{% include "css/header.css" %}</style>
+		<style>{% include "css/hero.css" %}</style>
+		<style>{% include "css/posts.css" %}</style>
+		<style>{% include "css/patterns.css" %}</style>
+		<style>{% include "css/resume.css" %}</style>
 
 		{#- Or you can add from node_modules #}
 		{# <style>{% include "node_modules/something.css" %}</style> #}
@@ -42,7 +49,6 @@
 		<a href="#main" id="skip-link" class="visually-hidden">Skip to main content</a>
 
 		<header>
-			<div class="container">
 			{#- Read more about `eleventy-navigation` at https://www.11ty.dev/docs/plugins/navigation/ #}
 				<nav>
 					<h2 class="visually-hidden">Top level navigation menu</h2>
@@ -52,7 +58,6 @@
 						{%- endfor %}
 					</ul>
 				</nav>
-			</div>
 		</header>
 
 		<main id="main">
