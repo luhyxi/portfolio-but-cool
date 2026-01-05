@@ -1,7 +1,5 @@
 /* Global Base Styles */
 * {
-	margin: 0;
-	padding: 0;
 	box-sizing: border-box;
 }
 
@@ -59,8 +57,13 @@ iframe {
 }
 
 /* Typography */
+h1 {
+	margin: auto;
+}
+
 p {
 	line-height: 1.5;
+	margin: auto;
 }
 
 p:last-child {
@@ -112,12 +115,13 @@ table th {
 main,
 footer {
 	padding: 1rem;
-	max-width: 40em;
-	margin: 0 auto;
+	margin: 0;
+	max-width: none;
+	overflow-x: hidden;
+	display: flow-root;
 }
 
 main :first-child {
-	margin-top: 0;
 }
 
 main:has(.hero) {
