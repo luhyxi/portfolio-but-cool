@@ -5,7 +5,7 @@ const eleventyNavigation = {
 };
 
 ---
-<div class="hero chess-pattern">
+<div class="hero">
 <div class="hero-content">
 
 # Luana Ritter
@@ -20,3 +20,5 @@ if it runs at scale, I’ve probably touched it.
 </div>
 </div>
 </div>
+
+{% renderFile "./_includes/talk-grid.md" %}

@@ -8,42 +8,11 @@
   justify-content: space-around;
 
 	width: 100%;
-	height: 100vh;
-  background:
-    radial-gradient(circle at 20% 50%, rgba(59, 130, 246, 0.12), transparent 50%),
-    radial-gradient(circle at 80% 80%, rgba(99, 102, 241, 0.12), transparent 50%),
-    linear-gradient(135deg, #0a1628, #1a2a3a 50%, #0f1b2e);
-
-	background-repeat: no-repeat;
-  background-size: cover;
+	height: 70vh;
 
   padding: 0px 100px;
 }
 
-.hero.chess-pattern {
-  background:
-    repeating-linear-gradient(
-      0deg,
-      rgba(255, 255, 255, 0.02) 0px,
-      rgba(255, 255, 255, 0.02) 20px,
-      transparent 20px,
-      transparent 40px
-    ),
-    repeating-linear-gradient(
-      90deg,
-      rgba(255, 255, 255, 0.02) 0px,
-      rgba(255, 255, 255, 0.02) 20px,
-      transparent 20px,
-      transparent 40px
-    ),
-    radial-gradient(circle at 20% 50%, rgba(59, 130, 246, 0.12), transparent 50%),
-    radial-gradient(circle at 80% 80%, rgba(99, 102, 241, 0.12), transparent 50%),
-    linear-gradient(135deg, #0a1628, #1a2a3a 50%, #0f1b2e);
-
-  background-repeat: repeat;
-  background-size: 40px 40px, 40px 40px, cover, cover, cover;
-  background-position: 0 0, 20px 20px, 0 0, 0 0, 0 0;
-}
 
 /* =========================
    HERO CONTENT
@@ -54,6 +23,7 @@
   flex-direction: column;
   align-items: center;
 	padding-bottom: 0.5rem;
+  --font-scale: 1.2;
 }
 
 
@@ -64,12 +34,12 @@
 .hero-name,
 .hero h1 {
   font-family: Georgia, serif;
-  font-size: 5rem;
+  font-size: calc(5rem * var(--font-scale));
   font-weight: 400;
 }
 
 .hero-title {
-  font-size: 1.5rem;
+  font-size: calc(1.5rem * var(--font-scale));
   color: #7dd3fc;
 	padding-bottom: 0.5rem;
 }
@@ -104,7 +74,7 @@
   color: #e5e7eb;
 
   text-decoration: none;
-  font-size: 0.875rem;
+  font-size: calc(0.875rem * var(--font-scale));
   font-weight: 500;
   letter-spacing: 0.02em;
 

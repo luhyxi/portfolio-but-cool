@@ -14,6 +14,24 @@
 	--text-color-link-visited: #fff;
 
 	--syntax-tab-size: 2;
+  --chess-bg:
+    repeating-linear-gradient(
+      0deg,
+      rgba(255, 255, 255, 0.02) 0px,
+      rgba(255, 255, 255, 0.02) 20px,
+      transparent 20px,
+      transparent 40px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.02) 0px,
+      rgba(255, 255, 255, 0.02) 20px,
+      transparent 20px,
+      transparent 40px
+    );
+
+  --chess-size: 40px 40px, 40px 40px;
+  --chess-position: 0 0, 20px 20px;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -27,6 +45,7 @@
 		--background-color: #172238;
 	}
 }
+
 
 
 
